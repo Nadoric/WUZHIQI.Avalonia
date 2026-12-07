@@ -102,3 +102,9 @@ verify-apk.ps1              APK 签名、对齐与 Manifest 检查
 ```
 
 内置字体采用 SIL Open Font License 1.1，完整许可见 [字体许可证](src/WUZIQI/Assets/Fonts/LICENSE.txt)。
+
+## 开源许可证
+
+本项目的原创程序代码采用 [GNU 通用公共许可证第 3 版](LICENSE)，仅适用第 3 版，SPDX 标识为 `GPL-3.0-only`。
+
+内置字体继续适用 [SIL Open Font License 1.1](src/WUZIQI/Assets/Fonts/LICENSE.txt)。其他第三方组件继续适用各自的许可证。
